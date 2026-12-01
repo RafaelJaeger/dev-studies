@@ -2,9 +2,10 @@ spring:
   application:
     name: dev-studies
   datasource:
-    url: jdbc:postgresql://localhost:5432/dev_studies
-    username: ${DB_USER:postgres}
-    password: ${DB_PASSWORD}
+    url: jdbc:postgresql://localhost:5432/${DB_NAME:dev_studies}
+    username: ${DB_USER:dev_studies}
+    password: ${DB_PASSWORD:dev_studies}
   jpa:
+    open-in-view: false
     hibernate:
       ddl-auto: validate
