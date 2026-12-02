@@ -1,5 +1,7 @@
 # dev-studies
 
+[![CI](https://github.com/RafaelJaeger/dev-studies/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RafaelJaeger/dev-studies/actions/workflows/ci.yml)
+
 A study organizer for developers that tells you what to do next.
 
 ## 🎯 Problem It Solves
